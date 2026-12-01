@@ -107,3 +107,13 @@
 **วิธีผลิตซ้ำ (ใช้ภาพ + เสียงเดิมทุกคลิปเพื่อให้ตัวละครคงที่):** HeyGen `create_video_from_image` · 9:16 · 1080p · expressiveness medium (ป้าแต๋ว high) · caption style default · ปิดท้ายทุกคลิปด้วยประโยคบอกว่าเป็นตัวละคร AI
 **ต้นทุนจริง:** 3 คลิป (~98 วิ) ใช้ 30 premium credits ≈ 10 credits/คลิป 30 วิ · เหลือ 733 credits ≈ ผลิตได้อีก ~70 คลิป · ภาพ OpenArt 30 เครดิต/ภาพ
 **ก่อนโพสต์:** ดูว่าออกเสียงภาษาอังกฤษในคลิปภาษาไทยถูกไหม · ซับอัตโนมัติของ James เป็นอังกฤษ ต้องเพิ่มซับไทยใน CapCut · เปิดป้าย "AI-generated" ใน TikTok/IG
+
+## ✅ ผลิตแล้ว: คลิป Yap ชุดที่ 2 (สูตร 7 ท่อนของ Jimmy Reilly, ธ.ค. 2026)
+สคริปต์เต็ม + ข้อความบนจอ + จอ Save Bait อยู่ใน `JIMMY_REILLY_APPLIED.md` (ภาพและเสียงเดิม, engine starfish, 9:16, 1080p, ซับฝังในคลิป)
+| ตัวละคร | คลิป | HeyGen |
+|---|---|---|
+| พี่แพร | YAP-01 ChatGPT × แอปหาคู่ | https://app.heygen.com/videos/d15773592be21508985455d7bb575180 |
+| ป้าแต๋ว | YAP-02 หลอกรัก × คริปโต (สถิติ: Bangkok Post/ตำรวจ 2565–2567) | https://app.heygen.com/videos/ff00f6f0831e57d57a2fac83d01776ec |
+| James | YAP-03 Serious guys stop scrolling for… | https://app.heygen.com/videos/93383f5d3aabe9c217c672685f0a189d |
+
+**ตัดต่อใน CapCut ก่อนโพสต์:** ใส่ ON SCREEN ทุกท่อน + ภาพหลักฐาน (ติดป้าย "ตัวอย่างจำลอง") + จอ Save Bait ค้าง 3 วิ · James เพิ่มซับไทย และพิมพ์คำว่า "ประโยค" ขึ้นจอตอน CTA (เสียงพูดว่า "the Thai word for sentences")
