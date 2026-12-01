@@ -3,6 +3,7 @@
 export const QR = {
   INFO: { title: '📘 ในเล่มมีอะไร', payload: 'INFO' },
   BUY: { title: '💳 ซื้อเลย', payload: 'BUY' },
+  LEAD_YES: { title: '🎁 ส่งให้เลย', payload: 'LEAD' },
   FAQ: { title: '❓ ถามก่อน', payload: 'FAQ' },
   BUMP_YES: { title: '✅ เอาด้วย +49฿', payload: 'BUMP_YES' },
   BUMP_NO: { title: 'เอาแค่เล่ม', payload: 'BUMP_NO' },
@@ -81,6 +82,9 @@ export const M = {
     url,
     'ชอบไหมคะ? ในเล่มเต็มมีอีก 90 ประโยค + วิธีคัดคนจริงจัง + เกราะกันมิจฉาชีพค่ะ',
   ],
+  // Confirm-first: ask before sending a link. The tap opens a normal chat (24h window)
+  // and looks like a conversation, not a mass-DM'd link.
+  leadConfirm: 'สวัสดีค่ะ 💛 เห็นคอมเมนต์ "ประโยค" แล้ว\nอยากได้ "10 ประโยคเปิดแชท + คำแปล" (PDF ฟรี) ใช่ไหมคะ? กดปุ่มด้านล่างได้เลย 👇',
   commentPublicReply: 'ส่งให้ทางแชทแล้วนะคะ 💛 เช็ก Messenger ได้เลยค่ะ',
 
   human: 'รับทราบค่ะ 🙏 แอดมินจะเข้ามาตอบในแชทนี้โดยเร็วที่สุดนะคะ',

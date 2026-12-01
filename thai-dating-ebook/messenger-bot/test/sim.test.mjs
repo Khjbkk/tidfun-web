@@ -129,11 +129,20 @@ test('bot echoes from our own app are ignored', async () => {
   assert.ok(!(await load(env, u)).humanUntil);
 });
 
-test('comment keyword sends private reply', async () => {
+test('comment keyword sends confirm-first private reply, no link', async () => {
   await hook({ id: env.PAGE_ID, changes: [{ field: 'feed', value: { item: 'comment', verb: 'add', comment_id: 'C1', message: 'ขอประโยคค่ะ', from: { id: 'X' } } }] });
   const pr = calls.find((c) => c.body.recipient && c.body.recipient.comment_id === 'C1');
-  assert.match(pr.body.message.text, /10 ประโยค/);
+  assert.match(pr.body.message.text, /ใช่ไหมคะ/);
+  assert.doesNotMatch(pr.body.message.text, /https?:/);
+  assert.equal(pr.body.message.quick_replies[0].payload, 'LEAD');
   assert.ok(calls.some((c) => c.url.includes('/C1/comments')));
+});
+
+test('tapping the confirm button sends the lead PDF without the welcome pitch', async () => {
+  const u = 'U_LEAD';
+  await msg(u, { text: '🎁 ส่งให้เลย', quick_reply: { payload: 'LEAD' } });
+  assert.match(texts(u), /10 ประโยคเปิดแชท/);
+  assert.ok((await load(env, u)).lead);
 });
 
 test('refund keyword hands over to human', async () => {

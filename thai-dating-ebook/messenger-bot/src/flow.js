@@ -249,15 +249,15 @@ export async function onMessagingEvent(env, ev) {
   return save(env, s);
 }
 
-// Comment containing the keyword -> private reply with the lead magnet.
+// Comment containing the keyword -> private reply that asks first; the PDF link is sent
+// only after the commenter taps "ส่งให้เลย" (LEAD), so no unsolicited links go out.
 export async function onFeedChange(env, change) {
   const v = change.value || {};
   if (change.field !== 'feed' || v.item !== 'comment' || v.verb !== 'add') return;
   if (!v.from || String(v.from.id) === String(env.PAGE_ID)) return;
   const kw = env.COMMENT_KEYWORD || 'ประโยค';
   if (!(v.message || '').includes(kw)) return;
-  const [t1, url, t3] = M.lead(fileUrl(env, 'lead'));
-  await privateReply(env, v.comment_id, `${t1}\n${url}\n\n${t3}`, [QR.BUY, QR.INFO]);
+  await privateReply(env, v.comment_id, M.leadConfirm, [QR.LEAD_YES]);
   if (env.PUBLIC_COMMENT_REPLY !== 'false') await publicCommentReply(env, v.comment_id, M.commentPublicReply);
 }
 
